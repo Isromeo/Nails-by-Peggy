@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nails by Peggy | Professional Nail Artistry - Ghana</title>
+  <!-- Google Fonts + Smooth Scroll -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #fffaf7;
+      font-family: 'Inter', sans-serif;
+      color: #2d2a2a;
+      line-height: 1.4;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --blush: #f6e0e4;
+      --rose: #f2c6cd;
+      --dusty-rose: #d9b2b2;
+      --gold: #c4a27a;
+      --deep-charcoal: #2d2a2a;
+      --cream: #fff9f5;
+      --accent-pink: #d4a5a5;
+    }
+
+    h1, h2, h3, .logo {
+      font-family: 'Playfair Display', serif;
+      font-weight: 500;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .currency-note-wrapper {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .sub-note {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      color: #b88b7e;
+      font-style: italic;
+    }
+
+    header {
+      background: var(--cream);
+      -webkit-backdrop-filter: blur(2px);
+      backdrop-filter: blur(2px);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #f3e5e0;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      flex-wrap: wrap;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #f0dbd4;
+    }
+    .logo {
+      font-size: 1.7rem;
+      color: #a75d5d;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #4d3b3b;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      color: #b87c6e;
+    }
+
+    .btn-contact-header {
+      background: #dbb6b0;
+      padding: 10px 24px;
+      border-radius: 40px;
+      color: white;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .btn-contact-header:hover {
+      background: #c49b92;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #fef6f2 0%, #fce9e6 100%);
+      padding: 80px 0 90px;
+    }
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .hero-text {
+      flex: 1;
+    }
+    .hero-text .badge {
+      background: #f2deda;
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #b46b5e;
+      margin-bottom: 20px;
+    }
+    .hero-text h1 {
+      font-size: 3.4rem;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      color: #3c2c2a;
+    }
+    .hero-text p {
+      font-size: 1.1rem;
+      color: #5c4b48;
+      margin-bottom: 32px;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: #cfa69b;
+      border: none;
+      padding: 14px 34px;
+      border-radius: 50px;
+      font-weight: 700;
+      color: white;
+      cursor: pointer;
+    }
+    .btn-primary:hover {
+      background: #b58274;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid #cfa69b;
+      padding: 12px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      color: #a75d5d;
+      cursor: pointer;
+    }
+    .hero-image {
+      flex: 1;
+      text-align: center;
+    }
+    .hero-image img {
+      max-width: 100%;
+      border-radius: 48px;
+      box-shadow: 0 25px 35px -12px rgba(0,0,0,0.15);
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .price-list-section {
+      padding: 80px 0;
+      background: white;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2.4rem;
+      margin-bottom: 16px;
+      color: #412e2b;
+    }
+    .section-sub {
+      text-align: center;
+      color: #9b7b74;
+      margin-bottom: 56px;
+      font-size: 1rem;
+    }
+    .pricing-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+    }
+    .price-card {
+      background: #fffbf9;
+      border-radius: 32px;
+      padding: 32px 28px;
+      min-width: 280px;
+      flex: 1;
+      max-width: 380px;
+      border: 1px solid #f5e4df;
+      transition: transform 0.2s;
+    }
+    .price-card:hover {
+      transform: translateY(-5px);
+    }
+    .price-card h3 {
+      font-size: 1.7rem;
+      color: #a75d5d;
+      border-bottom: 2px solid #f0dbd4;
+      display: inline-block;
+      padding-bottom: 8px;
+    }
+    .price-card .service-desc {
+      color: #7f6b66;
+      margin: 16px 0 20px;
+    }
+    .price-table {
+      width: 100%;
+      margin-top: 20px;
+    }
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px dashed #f0e0db;
+    }
+    .price-row .amount {
+      color: #b7705e;
+      font-weight: 700;
+    }
+    .badge-icon {
+      background: #f2e0db;
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 50px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      margin-top: 12px;
+    }
+    .currency-note {
+      text-align: center;
+      background: #f8f0ed;
+      display: inline-block;
+      padding: 6px 20px;
+      border-radius: 40px;
+      margin-bottom: 30px;
+      font-weight: 500;
+      color: #a75d5d;
+    }
+
+    .gallery {
+      padding: 70px 0;
+      background: #fffbf8;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      margin-top: 20px;
+    }
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 32px;
+      background: #faece8;
+      aspect-ratio: 1 / 1;
+      cursor: pointer;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.3s;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.03);
+    }
+
+    .reviews-section {
+      padding: 70px 0;
+      background: white;
+    }
+    .review-form-container {
+      background: #fffbf9;
+      border-radius: 32px;
+      padding: 32px;
+      margin-bottom: 50px;
+      border: 1px solid #f5e4df;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .review-form-container h3 {
+      text-align: center;
+      margin-bottom: 24px;
+      color: #a75d5d;
+    }
+    .rating-input {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 20px;
+      direction: rtl;
+    }
+    .rating-input input {
+      display: none;
+    }
+    .rating-input label {
+      font-size: 2rem;
+      color: #ddd;
+      cursor: pointer;
+    }
+    .rating-input input:checked ~ label,
+    .rating-input label:hover,
+    .rating-input label:hover ~ label {
+      color: #f5b642;
+    }
+    .review-form-container input, .review-form-container textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 60px;
+      border: 1px solid #f0dad4;
+      background: #fefaf8;
+      margin-bottom: 16px;
+      font-family: 'Inter', sans-serif;
+    }
+    .review-form-container textarea {
+      border-radius: 24px;
+      resize: vertical;
+    }
+    .btn-submit-review {
+      background: #cfa69b;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 40px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+    }
+    .reviews-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: center;
+      margin-top: 40px;
+    }
+    .review-card {
+      background: #fef9f7;
+      padding: 24px;
+      border-radius: 28px;
+      width: 320px;
+      border: 1px solid #f4e1db;
+    }
+    .review-stars {
+      color: #f5b642;
+      margin-bottom: 12px;
+    }
+    .review-text {
+      font-style: italic;
+      margin: 12px 0;
+      color: #4e3c38;
+    }
+    .reviewer-name {
+      font-weight: 700;
+      color: #a75d5d;
+      margin-top: 12px;
+    }
+    .review-date {
+      font-size: 0.7rem;
+      color: #b88b7e;
+      margin-top: 8px;
+    }
+    .avg-rating {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .avg-stars {
+      font-size: 1.5rem;
+      color: #f5b642;
+      margin-top: 8px;
+    }
+
+    .contact-section {
+      background: linear-gradient(135deg, #f7edea, #fff3f0);
+      padding: 80px 0;
+    }
+    .contact-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .contact-info {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .contact-info h2 {
+      font-size: 2.3rem;
+      margin-bottom: 20px;
+    }
+    .contact-info ul {
+      list-style: none;
+      margin: 24px 0;
+    }
+    .contact-info li {
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-size: 1rem;
+    }
+    .contact-info i {
+      color: #bc8476;
+      width: 28px;
+      font-size: 1.2rem;
+    }
+    .contact-details {
+      background: #fff3ef;
+      padding: 30px;
+      border-radius: 48px;
+      margin-top: 20px;
+      text-align: center;
+    }
+    .contact-details p {
+      margin: 12px 0;
+      font-size: 1.1rem;
+    }
+    .contact-details a {
+      color: #a75d5d;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-details a:hover {
+      color: #c28b7b;
+    }
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .social-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 55px;
+      height: 55px;
+      background: white;
+      border-radius: 50%;
+      font-size: 1.8rem;
+      color: #a75d5d;
+      transition: 0.2s;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    .social-links a:hover {
+      background: #cfa69b;
+      color: white;
+      transform: translateY(-5px);
+    }
+
+    footer {
+      background: #2a2220;
+      color: #e8dcd8;
+      padding: 48px 0 28px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+    .footer-col h4 {
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+      color: #f1d9d2;
+    }
+    .footer-col p, .footer-col a {
+      color: #cfbcb6;
+      text-decoration: none;
+    }
+    .social-icons {
+      display: flex;
+      gap: 20px;
+    }
+    .social-icons a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      font-size: 1.4rem;
+      transition: 0.2s;
+    }
+    .social-icons a:hover {
+      background: #cfa69b;
+      transform: translateY(-3px);
+    }
+    .copyright {
+      text-align: center;
+      border-top: 1px solid #443734;
+      padding-top: 28px;
+      font-size: 0.8rem;
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.9);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+    }
+    .lightbox.active {
+      display: flex;
+    }
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      object-fit: contain;
+      border-radius: 16px;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      color: white;
+      font-size: 2rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .nav-links {
+        gap: 24px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .hero-text h1 {
+        font-size: 2.4rem;
+      }
+      .container {
+        padding: 0 24px;
+      }
+      .hero-grid {
+        flex-direction: column-reverse;
+      }
+      .contact-info ul li {
+        justify-content: flex-start;
+      }
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo-area">
+        <img src="images/LOGO.jpeg" alt="Nails by Peggy Logo" class="logo-img" id="logoImage">
+        <div class="logo">Nails by Peggy <span>—</span></div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#prices">Price List</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="btn-contact-header" id="contactBtn">Contact Me</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="badge">✨ Professional Nail Artist — KNUST Campus, Ghana</div>
+        <h1>Where nails become <br> wearable art</h1>
+        <p>Luxury gel, acrylic sets, and custom designs. Book your appointment with Peggy for the perfect pamper session. 🇬🇭</p>
+        <div class="hero-buttons">
+          <button class="btn-primary" id="contactHeroBtn">Contact Me →</button>
+          <button class="btn-outline" id="pricesBtn">View price list</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/1.jpeg" alt="Elegant nail art by Peggy">
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" class="price-list-section">
+    <div class="container">
+      <h2 class="section-title">💰 Price List</h2>
+      <div class="currency-note-wrapper">
+        <span class="currency-note"><i class="fas fa-cedi-sign"></i> All prices in Ghana Cedis (GHS)</span>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card"><h3>✨ Gel Stick-On</h3><p class="service-desc">Watching set — hands and toes included</p><div class="price-table"><div class="price-row"><span>Short</span><span class="amount">₵120</span></div><div class="price-row"><span>Medium</span><span class="amount">₵150</span></div><div class="price-row"><span>Long</span><span class="amount">₵170</span></div></div><div class="badge-icon">✨ Hands + toes</div></div>
+        <div class="price-card"><h3>💎 Acrylic Set</h3><p class="service-desc">Hands (acrylic) + Gel Toe</p><div class="price-table"><div class="price-row"><span>Short</span><span class="amount">₵160</span></div><div class="price-row"><span>Medium</span><span class="amount">₵180</span></div><div class="price-row"><span>Long</span><span class="amount">₵200</span></div></div><div class="badge-icon">💅 Full set combo</div></div>
+        <div class="price-card"><h3>💅 Gel Stick-On</h3><p class="service-desc">Hands only</p><div class="price-table"><div class="price-row"><span>Short</span><span class="amount">₵80</span></div><div class="price-row"><span>Medium</span><span class="amount">₵110</span></div><div class="price-row"><span>Long</span><span class="amount">₵130</span></div></div></div>
+        <div class="price-card"><h3>💎 Acrylic Set</h3><p class="service-desc">Hands only — classic acrylic</p><div class="price-table"><div class="price-row"><span>Short</span><span class="amount">₵110</span></div><div class="price-row"><span>Medium</span><span class="amount">₵130</span></div><div class="price-row"><span>Long</span><span class="amount">₵150</span></div></div><div class="sub-note">Durable & long-lasting finish</div></div>
+      </div>
+      <div class="section-sub" style="margin-top: 40px;">📞 For custom designs, call or text <strong>0559978223</strong></div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2 class="section-title">📸 Gallery</h2>
+      <div class="section-sub">Nail art creations by Peggy — fresh from the studio</div>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="images/1.jpeg" alt="Nail Art Design 1 by Peggy"></div>
+        <div class="gallery-item"><img src="images/2.jpeg" alt="Nail Art Design 2 by Peggy"></div>
+        <div class="gallery-item"><img src="images/3.jpeg" alt="Nail Art Design 3 by Peggy"></div>
+        <div class="gallery-item"><img src="images/4.jpeg" alt="Nail Art Design 4 by Peggy"></div>
+        <div class="gallery-item"><img src="images/5.jpeg" alt="Nail Art Design 5 by Peggy"></div>
+        <div class="gallery-item"><img src="images/6.jpeg" alt="Nail Art Design 6 by Peggy"></div>
+        <div class="gallery-item"><img src="images/7.jpeg" alt="Nail Art Design 7 by Peggy"></div>
+        <div class="gallery-item"><img src="images/8.jpeg" alt="Nail Art Design 8 by Peggy"></div>
+        <div class="gallery-item"><img src="images/9.jpeg" alt="Nail Art Design 9 by Peggy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="reviews-section">
+    <div class="container">
+      <h2 class="section-title">⭐ Client Reviews</h2>
+      <div class="section-sub">What our happy clients say about their experience</div>
+      
+      <div class="avg-rating" id="avgRatingDisplay">
+        <h3>Average Rating</h3>
+        <div class="avg-stars" id="avgStars">★★★★★</div>
+        <p id="ratingCount">0 reviews</p>
+      </div>
+      
+      <div class="review-form-container">
+        <h3><i class="fas fa-pen"></i> Share Your Experience</h3>
+        <form id="reviewForm">
+          <div class="rating-input">
+            <input type="radio" name="rating" value="5" id="star5"><label for="star5">★</label>
+            <input type="radio" name="rating" value="4" id="star4"><label for="star4">★</label>
+            <input type="radio" name="rating" value="3" id="star3"><label for="star3">★</label>
+            <input type="radio" name="rating" value="2" id="star2"><label for="star2">★</label>
+            <input type="radio" name="rating" value="1" id="star1"><label for="star1">★</label>
+          </div>
+          <input type="text" id="reviewerName" placeholder="Your name" required>
+          <textarea id="reviewText" rows="3" placeholder="Share your experience with Peggy..." required></textarea>
+          <button type="submit" class="btn-submit-review">Submit Review</button>
+        </form>
+      </div>
+      
+      <div id="reviewsList" class="reviews-list"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="container contact-wrapper">
+      <div class="contact-info">
+        <h2>✨ Get in Touch</h2>
+        <p>Ready to pamper yourself? Contact Peggy to book your appointment or ask any questions!</p>
+        <div class="contact-details">
+          <p><i class="fas fa-phone-alt"></i> <strong>Call / WhatsApp:</strong> <a href="tel:+233559978223">0559978223</a></p>
+          <p><i class="fas fa-envelope"></i> <strong>Email:</strong> <a href="mailto:Ohemaapeggy8@gmail.com">Ohemaapeggy8@gmail.com</a></p>
+          <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> KNUST CAMPUS [KOTE], Ghana — by appointment</p>
+        </div>
+        <ul>
+          <li><i class="fas fa-calendar-check"></i> Same-day booking available</li>
+          <li><i class="fas fa-hand-holding-heart"></i> Private & sanitized studio</li>
+          <li><i class="fas fa-wine-glass-alt"></i> Complimentary beverages</li>
+        </ul>
+        <div class="social-links">
+          <a href="https://www.tiktok.com/@ohemaapeggy_backup" target="_blank" rel="noopener noreferrer" aria-label="TikTok - opens in new tab"><i class="fab fa-tiktok"></i><span class="sr-only">TikTok</span></a>
+          <a href="https://snapchat.com/add/ohemaapeggy2" target="_blank" rel="noopener noreferrer" aria-label="Snapchat - opens in new tab"><i class="fab fa-snapchat-ghost"></i><span class="sr-only">Snapchat</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>💅 Nails by Peggy</h4>
+        <p>Professional nail artistry in KNUST CAMPUS [KOTE], Ghana.</p>
+        <p style="margin-top: 8px;">📞 0559978223</p>
+        <p>✉️ Ohemaapeggy8@gmail.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <p><a href="#home">Home</a></p>
+        <p><a href="#prices">Price List</a></p>
+        <p><a href="#gallery">Gallery</a></p>
+        <p><a href="#reviews">Reviews</a></p>
+        <p><a href="#contact">Contact</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Mon - Fri: 10am – 7pm</p>
+        <p>Sat: 9am – 6pm</p>
+        <p>Sun: Closed (by request)</p>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Me</h4>
+        <div class="social-icons">
+          <a href="https://www.tiktok.com/@ohemaapeggy_backup" target="_blank" rel="noopener noreferrer" aria-label="TikTok - opens in new tab"><i class="fab fa-tiktok"></i><span class="sr-only">TikTok</span></a>
+          <a href="https://snapchat.com/add/ohemaapeggy2" target="_blank" rel="noopener noreferrer" aria-label="Snapchat - opens in new tab"><i class="fab fa-snapchat-ghost"></i><span class="sr-only">Snapchat</span></a>
+        </div>
+        <p style="margin-top: 12px;">@nailsbypeggy</p>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 Nails by Peggy — KNUST CAMPUS [KOTE], Ghana. All rights reserved. 💅
+    </div>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox">
+  <span class="lightbox-close" aria-label="Close lightbox">&times;</span>
+  <img id="lightboxImg" src="" alt="Enlarged nail art">
+</div>
+
+<script>
+  (function() {
+    // Lightbox functionality
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxClose = document.querySelector('.lightbox-close');
+    
+    document.querySelectorAll('.gallery-item img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.classList.add('active');
+      });
+    });
+    
+    if(lightboxClose) {
+      lightboxClose.addEventListener('click', () => lightbox.classList.remove('active'));
+      lightbox.addEventListener('click', (e) => { if(e.target === lightbox) lightbox.classList.remove('active'); });
+    }
+    
+    // Reviews System
+    let reviews = [];
+    
+    function loadReviews() {
+      const stored = localStorage.getItem('nailsByPeggy_Reviews');
+      reviews = stored ? JSON.parse(stored) : [
+        { name: "Sarah K.", rating: 5, text: "Peggy is an absolute artist! My acrylic set lasted over 4 weeks. Best nail tech in KNUST!", date: "2025-03-20" },
+        { name: "Michelle L.", rating: 5, text: "Beautiful work and affordable prices! Highly recommend Peggy.", date: "2025-03-18" },
+        { name: "Jessica T.", rating: 5, text: "Professional, clean, and amazing attention to detail. Best in Accra!", date: "2025-03-15" }
+      ];
+      displayReviews();
+      updateAvgRating();
+    }
+    
+    function saveReviews() { localStorage.setItem('nailsByPeggy_Reviews', JSON.stringify(reviews)); }
+    
+    function displayReviews() {
+      const container = document.getElementById('reviewsList');
+      if(!container) return;
+      if(reviews.length === 0) { container.innerHTML = '<div style="text-align:center; padding:40px;">No reviews yet. Be the first!</div>'; return; }
+      container.innerHTML = reviews.map(r => `
+        <div class="review-card">
+          <div class="review-stars">${'★'.repeat(r.rating)}${'☆'.repeat(5-r.rating)}</div>
+          <p class="review-text">"${r.text}"</p>
+          <div class="reviewer-name">— ${r.name}</div>
+          <div class="review-date">${r.date}</div>
+        </div>
+      `).join('');
+    }
+    
+    function updateAvgRating() {
+      if(reviews.length === 0) { document.getElementById('avgStars').innerHTML = '☆☆☆☆☆'; document.getElementById('ratingCount').innerHTML = '0 reviews'; return; }
+      const avg = reviews.reduce((s, r) => s + r.rating, 0) / reviews.length;
+      document.getElementById('avgStars').innerHTML = '★'.repeat(Math.round(avg)) + '☆'.repeat(5-Math.round(avg));
+      document.getElementById('ratingCount').innerHTML = `${reviews.length} review${reviews.length !== 1 ? 's' : ''} • ${avg.toFixed(1)}/5`;
+    }
+    
+    document.getElementById('reviewForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const rating = document.querySelector('input[name="rating"]:checked');
+      const name = document.getElementById('reviewerName')?.value.trim();
+      const text = document.getElementById('reviewText')?.value.trim();
+      if(!rating || !name || !text) { alert('Please complete all fields'); return; }
+      reviews.unshift({ name, rating: parseInt(rating.value), text, date: new Date().toISOString().split('T')[0] });
+      saveReviews();
+      displayReviews();
+      updateAvgRating();
+      e.target.reset();
+      alert('✅ Thank you for your review!');
+    });
+    
+    // Smooth scrolling
+    const scrollToElement = (id) => { const el = document.getElementById(id); if(el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+    document.getElementById('contactBtn')?.addEventListener('click', (e) => { e.preventDefault(); scrollToElement('contact'); });
+    document.getElementById('contactHeroBtn')?.addEventListener('click', (e) => { e.preventDefault(); scrollToElement('contact'); });
+    document.getElementById('pricesBtn')?.addEventListener('click', (e) => { e.preventDefault(); scrollToElement('prices'); });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const href = link.getAttribute('href');
+        if(href && href.startsWith('#')) scrollToElement(href.substring(1));
+      });
+    });
+    
+    // Logo fallback
+    const logoImage = document.getElementById('logoImage');
+    if(logoImage) logoImage.onerror = () => { logoImage.src = 'https://via.placeholder.com/52x52?text=💅'; };
+    
+    loadReviews();
+  })();
+</script>
+</body>
+</html>

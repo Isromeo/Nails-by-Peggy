@@ -31,6 +31,7 @@
       --deep-charcoal: #2d2a2a;
       --cream: #fff9f5;
       --accent-pink: #d4a5a5;
+      --whatsapp-green: #25D366;
     }
 
     h1, h2, h3, .logo {
@@ -107,8 +108,8 @@
       color: #b87c6e;
     }
 
-    .btn-contact-header {
-      background: #dbb6b0;
+    .btn-whatsapp-header {
+      background: #25D366;
       padding: 10px 24px;
       border-radius: 40px;
       color: white;
@@ -116,9 +117,13 @@
       border: none;
       cursor: pointer;
       transition: 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
-    .btn-contact-header:hover {
-      background: #c49b92;
+    .btn-whatsapp-header:hover {
+      background: #128C7E;
+      transform: scale(0.97);
     }
 
     .hero {
@@ -161,16 +166,20 @@
       flex-wrap: wrap;
     }
     .btn-primary {
-      background: #cfa69b;
+      background: #25D366;
       border: none;
       padding: 14px 34px;
       border-radius: 50px;
       font-weight: 700;
       color: white;
       cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
     }
     .btn-primary:hover {
-      background: #b58274;
+      background: #128C7E;
+      transform: translateY(-2px);
     }
     .btn-outline {
       background: transparent;
@@ -405,11 +414,11 @@
       margin-top: 8px;
     }
 
-    .contact-section {
+    .booking-section {
       background: linear-gradient(135deg, #f7edea, #fff3f0);
       padding: 80px 0;
     }
-    .contact-wrapper {
+    .booking-wrapper {
       display: flex;
       flex-wrap: wrap;
       gap: 48px;
@@ -417,19 +426,19 @@
       justify-content: center;
       text-align: center;
     }
-    .contact-info {
+    .booking-info {
       max-width: 600px;
       margin: 0 auto;
     }
-    .contact-info h2 {
+    .booking-info h2 {
       font-size: 2.3rem;
       margin-bottom: 20px;
     }
-    .contact-info ul {
+    .booking-info ul {
       list-style: none;
       margin: 24px 0;
     }
-    .contact-info li {
+    .booking-info li {
       margin-bottom: 14px;
       display: flex;
       align-items: center;
@@ -437,53 +446,81 @@
       gap: 12px;
       font-size: 1rem;
     }
-    .contact-info i {
+    .booking-info i {
       color: #bc8476;
       width: 28px;
       font-size: 1.2rem;
     }
-    .contact-details {
-      background: #fff3ef;
-      padding: 30px;
+    .whatsapp-booking-card {
+      background: white;
+      padding: 40px 32px;
       border-radius: 48px;
-      margin-top: 20px;
+      box-shadow: 0 30px 40px -18px rgba(91, 50, 43, 0.2);
       text-align: center;
+      max-width: 500px;
+      margin: 0 auto;
     }
-    .contact-details p {
-      margin: 12px 0;
-      font-size: 1.1rem;
+    .whatsapp-booking-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #25D366;
     }
-    .contact-details a {
-      color: #a75d5d;
-      text-decoration: none;
-      font-weight: 600;
+    .whatsapp-booking-card p {
+      margin-bottom: 20px;
+      color: #5f4640;
     }
-    .contact-details a:hover {
-      color: #c28b7b;
-    }
-    .social-links {
-      display: flex;
-      justify-content: center;
-      gap: 25px;
-      margin-top: 30px;
-    }
-    .social-links a {
+    .whatsapp-button-large {
+      background: #25D366;
+      color: white;
+      border: none;
+      padding: 18px 40px;
+      border-radius: 60px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      width: 55px;
-      height: 55px;
-      background: white;
-      border-radius: 50%;
-      font-size: 1.8rem;
-      color: #a75d5d;
+      gap: 12px;
       transition: 0.2s;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      margin-top: 10px;
     }
-    .social-links a:hover {
-      background: #cfa69b;
-      color: white;
-      transform: translateY(-5px);
+    .whatsapp-button-large:hover {
+      background: #128C7E;
+      transform: scale(1.02);
+    }
+    .service-selector {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 60px;
+      border: 1px solid #f0dad4;
+      background: #fefaf8;
+      font-family: 'Inter', sans-serif;
+      margin: 20px 0;
+    }
+    .booking-form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+    .booking-form-group label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #5f4640;
+      display: block;
+    }
+    .booking-form-group input {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 60px;
+      border: 1px solid #f0dad4;
+      background: #fefaf8;
+      font-family: 'Inter', sans-serif;
+    }
+    .contact-details {
+      background: #fff3ef;
+      padding: 20px;
+      border-radius: 28px;
+      margin-top: 20px;
     }
 
     footer {
@@ -583,7 +620,7 @@
       .hero-grid {
         flex-direction: column-reverse;
       }
-      .contact-info ul li {
+      .booking-info ul li {
         justify-content: flex-start;
       }
     }
@@ -614,9 +651,9 @@
         <li><a href="#prices">Price List</a></li>
         <li><a href="#gallery">Gallery</a></li>
         <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#book">Book</a></li>
       </ul>
-      <button class="btn-contact-header" id="contactBtn">Contact Me</button>
+      <button class="btn-whatsapp-header" id="whatsappHeaderBtn"><i class="fab fa-whatsapp"></i> WhatsApp</button>
     </div>
   </div>
 </header>
@@ -627,9 +664,9 @@
       <div class="hero-text">
         <div class="badge">✨ Professional Nail Artist — KNUST Campus, Ghana</div>
         <h1>Where nails become <br> wearable art</h1>
-        <p>Luxury gel, acrylic sets, and custom designs. Book your appointment with Peggy for the perfect pamper session. 🇬🇭</p>
+        <p>Luxury gel, acrylic sets, and custom designs. Book your appointment with Peggy via WhatsApp for the perfect pamper session. 🇬🇭</p>
         <div class="hero-buttons">
-          <button class="btn-primary" id="contactHeroBtn">Contact Me →</button>
+          <button class="btn-primary" id="whatsappHeroBtn"><i class="fab fa-whatsapp"></i> Book on WhatsApp →</button>
           <button class="btn-outline" id="pricesBtn">View price list</button>
         </div>
       </div>
@@ -704,25 +741,68 @@
     </div>
   </section>
 
-  <section id="contact" class="contact-section">
-    <div class="container contact-wrapper">
-      <div class="contact-info">
-        <h2>✨ Get in Touch</h2>
-        <p>Ready to pamper yourself? Contact Peggy to book your appointment or ask any questions!</p>
-        <div class="contact-details">
-          <p><i class="fas fa-phone-alt"></i> <strong>Call / WhatsApp:</strong> <a href="tel:+233559978223">0559978223</a></p>
-          <p><i class="fas fa-envelope"></i> <strong>Email:</strong> <a href="mailto:Ohemaapeggy8@gmail.com">Ohemaapeggy8@gmail.com</a></p>
-          <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> KNUST CAMPUS [KOTE], Ghana — by appointment</p>
+  <section id="book" class="booking-section">
+    <div class="container">
+      <div class="booking-wrapper">
+        <div class="booking-info">
+          <h2>✨ Book on WhatsApp</h2>
+          <p>Click the button below to start a WhatsApp chat with Peggy. Send your name, preferred service, date, and time!</p>
+          <ul>
+            <li><i class="fab fa-whatsapp"></i> Fast & easy booking</li>
+            <li><i class="fas fa-clock"></i> Get instant confirmation</li>
+            <li><i class="fas fa-comment-dots"></i> Ask questions directly</li>
+          </ul>
+          <div class="contact-details">
+            <p><i class="fas fa-phone-alt"></i> <strong>WhatsApp Number:</strong> 0559978223</p>
+            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> Ohemaapeggy8@gmail.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> KNUST CAMPUS [KOTE], Ghana — by appointment</p>
+          </div>
         </div>
-        <ul>
-          <li><i class="fas fa-calendar-check"></i> Same-day booking available</li>
-          <li><i class="fas fa-hand-holding-heart"></i> Private & sanitized studio</li>
-          <li><i class="fas fa-wine-glass-alt"></i> Complimentary beverages</li>
-        </ul>
-        <div class="social-links">
-          <a href="https://www.tiktok.com/@ohemaapeggy_backup" target="_blank" rel="noopener noreferrer" aria-label="TikTok - opens in new tab"><i class="fab fa-tiktok"></i><span class="sr-only">TikTok</span></a>
-          <a href="https://snapchat.com/add/ohemaapeggy2" target="_blank" rel="noopener noreferrer" aria-label="Snapchat - opens in new tab"><i class="fab fa-snapchat-ghost"></i><span class="sr-only">Snapchat</span></a>
+      </div>
+      
+      <div class="whatsapp-booking-card">
+        <h3><i class="fab fa-whatsapp"></i> Book via WhatsApp</h3>
+        <p>Click the button below to message Peggy directly on WhatsApp</p>
+        
+        <div class="booking-form-group">
+          <label for="bookingName">Your Name</label>
+          <input type="text" id="bookingName" placeholder="Enter your name">
         </div>
+        
+        <div class="booking-form-group">
+          <label for="bookingService">Select Service</label>
+          <select id="bookingService" class="service-selector">
+            <option value="">Choose a service</option>
+            <option>Gel Stick-On Set (Hands+Toes) Short ₵120</option>
+            <option>Gel Stick-On Set (Hands+Toes) Medium ₵150</option>
+            <option>Gel Stick-On Set (Hands+Toes) Long ₵170</option>
+            <option>Acrylic Set + Gel Toe Short ₵160</option>
+            <option>Acrylic Set + Gel Toe Medium ₵180</option>
+            <option>Acrylic Set + Gel Toe Long ₵200</option>
+            <option>Gel Stick-On Hands Only Short ₵80</option>
+            <option>Gel Stick-On Hands Only Medium ₵110</option>
+            <option>Gel Stick-On Hands Only Long ₵130</option>
+            <option>Acrylic Hands Only Short ₵110</option>
+            <option>Acrylic Hands Only Medium ₵130</option>
+            <option>Acrylic Hands Only Long ₵150</option>
+            <option>Custom Nail Art (consultation)</option>
+          </select>
+        </div>
+        
+        <div class="booking-form-group">
+          <label for="bookingDate">Preferred Date</label>
+          <input type="date" id="bookingDate">
+        </div>
+        
+        <div class="booking-form-group">
+          <label for="bookingTime">Preferred Time</label>
+          <input type="time" id="bookingTime">
+        </div>
+        
+        <button class="whatsapp-button-large" id="whatsappBookBtn">
+          <i class="fab fa-whatsapp"></i> Book Now on WhatsApp
+        </button>
+        <p style="margin-top: 20px; font-size: 0.8rem; color: #b88b7e;">You'll be redirected to WhatsApp to confirm your booking</p>
       </div>
     </div>
   </section>
@@ -743,7 +823,7 @@
         <p><a href="#prices">Price List</a></p>
         <p><a href="#gallery">Gallery</a></p>
         <p><a href="#reviews">Reviews</a></p>
-        <p><a href="#contact">Contact</a></p>
+        <p><a href="#book">Book on WhatsApp</a></p>
       </div>
       <div class="footer-col">
         <h4>Hours</h4>
@@ -754,8 +834,10 @@
       <div class="footer-col">
         <h4>Follow Me</h4>
         <div class="social-icons">
-          <a href="https://www.tiktok.com/@ohemaapeggy_backup" target="_blank" rel="noopener noreferrer" aria-label="TikTok - opens in new tab"><i class="fab fa-tiktok"></i><span class="sr-only">TikTok</span></a>
-          <a href="https://snapchat.com/add/ohemaapeggy2" target="_blank" rel="noopener noreferrer" aria-label="Snapchat - opens in new tab"><i class="fab fa-snapchat-ghost"></i><span class="sr-only">Snapchat</span></a>
+          <a href="https://instagram.com/nailsbypeggy" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i><span class="sr-only">Instagram</span></a>
+          <a href="https://www.tiktok.com/@ohemaapeggy_backup" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i><span class="sr-only">TikTok</span></a>
+          <a href="https://snapchat.com/add/ohemaapeggy2" target="_blank" rel="noopener noreferrer" aria-label="Snapchat"><i class="fab fa-snapchat-ghost"></i><span class="sr-only">Snapchat</span></a>
+          <a href="https://wa.me/233559978223" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i><span class="sr-only">WhatsApp</span></a>
         </div>
         <p style="margin-top: 12px;">@nailsbypeggy</p>
       </div>
@@ -773,7 +855,43 @@
 
 <script>
   (function() {
-    // Lightbox functionality
+    const WHATSAPP_NUMBER = "233559978223"; // Ghana number without leading 0
+    
+    function openWhatsApp(name, service, date, time) {
+      let message = "Hello Peggy! I'd like to book an appointment 💅\n\n";
+      if(name) message += `Name: ${name}\n`;
+      if(service) message += `Service: ${service}\n`;
+      if(date) message += `Preferred Date: ${date}\n`;
+      if(time) message += `Preferred Time: ${time}\n`;
+      message += "\nPlease confirm my booking. Thank you!";
+      
+      const encodedMessage = encodeURIComponent(message);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`, '_blank');
+    }
+    
+    // WhatsApp booking button
+    const whatsappBookBtn = document.getElementById('whatsappBookBtn');
+    if(whatsappBookBtn) {
+      whatsappBookBtn.addEventListener('click', () => {
+        const name = document.getElementById('bookingName')?.value.trim();
+        const service = document.getElementById('bookingService')?.value;
+        const date = document.getElementById('bookingDate')?.value;
+        const time = document.getElementById('bookingTime')?.value;
+        openWhatsApp(name, service, date, time);
+      });
+    }
+    
+    // Header WhatsApp button
+    document.getElementById('whatsappHeaderBtn')?.addEventListener('click', () => {
+      openWhatsApp('', '', '', '');
+    });
+    
+    // Hero WhatsApp button
+    document.getElementById('whatsappHeroBtn')?.addEventListener('click', () => {
+      openWhatsApp('', '', '', '');
+    });
+    
+    // Lightbox
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightboxImg');
     const lightboxClose = document.querySelector('.lightbox-close');
@@ -843,8 +961,6 @@
     
     // Smooth scrolling
     const scrollToElement = (id) => { const el = document.getElementById(id); if(el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-    document.getElementById('contactBtn')?.addEventListener('click', (e) => { e.preventDefault(); scrollToElement('contact'); });
-    document.getElementById('contactHeroBtn')?.addEventListener('click', (e) => { e.preventDefault(); scrollToElement('contact'); });
     document.getElementById('pricesBtn')?.addEventListener('click', (e) => { e.preventDefault(); scrollToElement('prices'); });
     document.querySelectorAll('.nav-links a').forEach(link => {
       link.addEventListener('click', (e) => {
